@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Excelの一時ファイル
+~$*.xlsx
+
+# 公開しない作業用ファイル
+PLAN.md
+article/
