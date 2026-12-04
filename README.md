@@ -4,7 +4,7 @@
 
 AIには項目名のリストと根拠だけを出力させ、DET・RET・FTRの個数はスクリプト、複雑度・FP・工数はExcelの数式で求めます。解説記事はQiitaにあります。
 
-- Claude Codeへの指示の出し方: <1本目のURL>
+- Claude Codeへの指示の出し方: https://qiita.com/kukid444/items/9a1630c4fde4c4edeb61
 - FP見積もりの手順とExcel: <2本目のURL>
 
 ## ディレクトリ構成
