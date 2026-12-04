@@ -5,6 +5,7 @@
 """
 import argparse
 import json
+import sys
 from pathlib import Path
 
 from openpyxl import Workbook
@@ -292,4 +293,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     data = json.loads(Path(a.input).read_text(encoding="utf-8")) if a.input else None
     build(data).save(a.output)
+    # Windowsで出力を他のプログラムが受け取る場合(Claude Codeなど)、既定の文字コードでは文字化けするためUTF-8にする
+    if not sys.stdout.isatty():
+        sys.stdout.reconfigure(encoding="utf-8")
     print(f"出力: {a.output}")
